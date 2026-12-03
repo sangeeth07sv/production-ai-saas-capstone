@@ -17,3 +17,9 @@ def health():
 @app.post("/analyze")
 def analyze(data: Input):
     return route(data.text)
+
+from .evaluation import evaluate
+
+@app.get("/evaluation")
+def evaluation():
+    return evaluate()
